@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwick — The Last Lantern</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div id="hud-title">EMBERWICK <span>&middot; The Last Lantern</span></div>
+    <div id="hud-objective"><span class="hud-label">GOAL</span><span id="objective-text">Find the stolen dawn ember</span></div>
+    <div id="hud-progress">
+      <span id="lantern-dots" title="Lanterns lit"></span>
+      <span id="room-dots" title="Rooms"></span>
+    </div>
+  </header>
+
+  <main id="scene" aria-label="Game scene">
+    <div id="scene-bg"></div>
+    <div id="scene-mid"></div>
+    <div id="character" title="Wren, the lantern-keeper"></div>
+    <div id="hotspots"></div>
+    <div id="toast"></div>
+  </main>
+
+  <section id="dialogue" aria-live="polite">
+    <div id="speaker">NARRATOR</div>
+    <div id="dialogue-text">The lanterns of Emberwick have gone dark. Somewhere in the dusk, a moth laughs.</div>
+    <div id="dialogue-choices"></div>
+  </section>
+
+  <footer id="inventory-bar">
+    <div id="inventory-label">SATCHEL</div>
+    <div id="inventory-slots"></div>
+    <div id="inventory-hint">Click an object, then click where to use it.</div>
+  </footer>
+
+  <div id="ending" hidden>
+    <div id="ending-card">
+      <div id="ending-kicker"></div>
+      <h1 id="ending-title"></h1>
+      <p id="ending-text"></p>
+      <div id="ending-stats"></div>
+      <button id="play-again" type="button">Play again</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/items.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/dialogue.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
